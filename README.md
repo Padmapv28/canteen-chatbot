@@ -219,7 +219,7 @@ These insights help optimize menu offerings and improve the ordering experience.
 - 🎓 B.Tech AI & Data Science | SJC Institute of Technology
 - 💼 [LinkedIn](https://linkedin.com/in/padmapv28)
 - 🐱 [GitHub](https://github.com/Padmapv28)
-- 📧 padmapv28@gmail.com
+- 📧 padmavenugopal28@gmail.com
 
 ---
 
