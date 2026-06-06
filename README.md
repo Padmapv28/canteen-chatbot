@@ -1,4 +1,4 @@
-# 🍽️ Food Companion — WhatsApp Canteen Chatbot
+# Food Companion — WhatsApp Canteen Chatbot
 
 [![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)](https://python.org)
 [![Flask](https://img.shields.io/badge/Flask-Web%20Framework-black?logo=flask)](https://flask.palletsprojects.com)
@@ -8,9 +8,7 @@
 
 > A smart WhatsApp-integrated canteen chatbot that helps users browse menus, place food orders, and locate nearby hotels — all through a simple chat interface. Built with Python, Flask, Twilio API, and Google Maps integration.
 
----
-
-## 📌 Table of Contents
+Table of Contents
 
 - [About the Project](#-about-the-project)
 - [Features](#-features)
@@ -23,8 +21,7 @@
 - [Author](#-author)
 
 ---
-
-## 🧠 About the Project
+About the Project
 
 **Food Companion** is an end-to-end WhatsApp chatbot designed for college canteens and small food businesses. Users can interact via WhatsApp to:
 
@@ -37,34 +34,33 @@ This project demonstrates full-stack integration of **conversational AI, REST AP
 
 ---
 
-## ✨ Features
+ Features
 
 | Feature | Description |
-|--------|-------------|
-| 🤖 WhatsApp Bot | Real-time chat interface via Twilio WhatsApp API |
-| 🍕 Menu Browsing | Users can view available food items and prices |
-| 📍 Location Service | Fetches and shares hotel location via Google Maps API |
-| 💬 Natural Conversation | Keyword-based intelligent response flow |
-| 🌐 Web Interface | Clean HTML/CSS frontend for admin/demo view |
-| 📊 User Analytics | Tracks user interaction patterns and order flow |
-| 🔁 Webhook Integration | Flask-based webhook handles all incoming messages |
+
+WhatsApp Bot | Real-time chat interface via Twilio WhatsApp API |
+Menu Browsing | Users can view available food items and prices |
+Location Service | Fetches and shares hotel location via Google Maps API |
+Natural Conversation | Keyword-based intelligent response flow |
+Web Interface | Clean HTML/CSS frontend for admin/demo view |
+User Analytics | Tracks user interaction patterns and order flow |
+Webhook Integration | Flask-based webhook handles all incoming messages |
 
 ---
 
-## 🛠️ Tech Stack
+ Tech Stack
 
-**Backend:**
+Backend:
 - Python 3.x
 - Flask (Web Framework & Webhook Server)
 - SQLite (Database)
 - REST APIs
-
-**Integrations:**
+Integrations:
 - Twilio API (WhatsApp Messaging)
 - Google Maps API (Location Services)
 - ngrok (Local Tunnel for Webhook)
 
-**Frontend:**
+Frontend:
 - HTML5
 - CSS3
 
@@ -74,7 +70,7 @@ This project demonstrates full-stack integration of **conversational AI, REST AP
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 User (WhatsApp)
@@ -92,11 +88,8 @@ Flask Webhook Server (app.py)
    │                 │
 SQLite DB      Google Maps API
 (Menu/Orders)  (Location Data)
-```
 
----
-
-## 🚀 Getting Started
+ Getting Started
 
 ### Prerequisites
 
@@ -153,31 +146,29 @@ ngrok http 5000
 
 ---
 
-## 💬 How It Works
+##  How It Works
 
 ```
 User: "Hi"
-Bot:  "Welcome to Food Companion! 🍽️
+Bot:  "Welcome to Food Companion! 
        1. View Menu
        2. Find Location
        3. Place Order"
 
 User: "1"
 Bot:  "Today's Menu:
-       🍛 Veg Thali - ₹60
-       🍜 Noodles   - ₹45
-       ☕ Tea        - ₹10"
+      Veg Thali - ₹60
+      Noodles   - ₹45
+      Tea        - ₹10"
 
 User: "2"
-Bot:  "Here's our location 📍
+Bot:  "Here's our location
        [Google Maps Link]"
-```
 
----
 
-## 📁 Project Structure
+Project Structure
 
-```
+
 canteen-chatbot/
 │
 ├── app.py              # Main Flask application & webhook handler
@@ -187,11 +178,6 @@ canteen-chatbot/
 ├── Procfile            # Heroku deployment config
 ├── launch.json         # VS Code debug config
 └── README.md           # Project documentation
-```
-
----
-
-## 📊 Analytics & Insights
 
 The chatbot tracks and logs:
 - Total user interactions per session
@@ -201,9 +187,7 @@ The chatbot tracks and logs:
 
 These insights help optimize menu offerings and improve the ordering experience.
 
----
-
-## 🔮 Future Improvements
+ Future Improvements
 
 - [ ] Add payment gateway integration (Razorpay/UPI)
 - [ ] ML-based food recommendation engine
@@ -211,16 +195,9 @@ These insights help optimize menu offerings and improve the ordering experience.
 - [ ] Multi-language support (Kannada, Hindi)
 - [ ] Order history & loyalty points system
 
----
-
-## 👩‍💻 Author
-
+ Author
 **Padma P V**
-- 🎓 B.Tech AI & Data Science | SJC Institute of Technology
-- 💼 [LinkedIn](https://linkedin.com/in/padmapv28)
-- 🐱 [GitHub](https://github.com/Padmapv28)
-- 📧 padmavenugopal28@gmail.com
-
----
-
-> ⭐ If you found this project useful, please give it a star! It motivates me to build more. 🙏
+- B.Tech AI & Data Science | SJC Institute of Technology
+- [LinkedIn](https://linkedin.com/in/padmapv28)
+- [GitHub](https://github.com/Padmapv28)
+- padmavenugopal28@gmail.com
